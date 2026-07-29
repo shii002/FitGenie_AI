@@ -1,6 +1,8 @@
 import streamlit as st
 import pandas as pd
+from utils.style import load_css
 
+load_css()
 st.title("🥗 Diet Recommendation")
 
 food_df = pd.read_csv("FOOD-DATA-GROUP1.csv")

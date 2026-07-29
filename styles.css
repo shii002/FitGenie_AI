@@ -1,0 +1,113 @@
+/* ===========================
+   FitGenie AI Theme
+=========================== */
+
+/* Background */
+.stApp {
+    background: #F8FAFC;
+}
+
+/* Main Container */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1200px;
+}
+
+/* Headings */
+h1 {
+    color: #0F172A;
+    font-weight: 700;
+}
+
+h2, h3 {
+    color: #1E293B;
+}
+
+/* Paragraph */
+p {
+    color: #475569;
+    font-size: 16px;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: #111827;
+}
+
+section[data-testid="stSidebar"] * {
+    color: white;
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    height: 52px;
+    border-radius: 12px;
+    border: none;
+    background: #e08012;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton > button:hover {
+    background: #ce5408;
+    transform: translateY(-2px);
+}
+
+/* Input Fields */
+.stTextInput input,
+.stNumberInput input,
+.stSelectbox div,
+.stTextArea textarea {
+    border-radius: 10px;
+}
+
+/* Metric Cards */
+div[data-testid="stMetric"] {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Success Box */
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+/* Tables */
+table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+thead tr {
+    background: #c63838;
+    color: white;
+}
+
+/* Divider */
+hr {
+    margin: 25px 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 10px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: gray;
+    margin-top: 40px;
+    font-size: 14px;
+}
