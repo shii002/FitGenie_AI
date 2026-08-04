@@ -1,20 +1,25 @@
 import streamlit as st
 from utils.style import load_css
+from utils.auth import login, logout
+from utils.auth import login
 
+if not login():
+    st.stop()
 # ---------------- Page Configuration ----------------
 st.set_page_config(
     page_title="FitGenie AI",
-    page_icon="💪",
+    page_icon="🏋️ ",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
 # ---------------- Load CSS ----------------
 load_css()
-
+if not login():
+    st.stop()
 # ---------------- Sidebar ----------------
 with st.sidebar:
-    st.title("💪 FitGenie AI")
+    st.title("🏋️ FitGenie AI ")
     st.markdown("---")
 
     st.success("🔥 Calories Prediction")
@@ -24,7 +29,7 @@ with st.sidebar:
 
     st.markdown("---")
     st.info("Built using Machine Learning + Google Gemini AI")
-
+logout()
 # ---------------- Home Page ----------------
 st.title("💪 FitGenie AI")
 
