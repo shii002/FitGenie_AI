@@ -1,10 +1,7 @@
 import streamlit as st
 from utils.style import load_css
 from utils.auth import login, logout
-from utils.auth import login
 
-if not login():
-    st.stop()
 # ---------------- Page Configuration ----------------
 st.set_page_config(
     page_title="FitGenie AI",
