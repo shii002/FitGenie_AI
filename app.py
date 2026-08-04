@@ -12,8 +12,7 @@ st.set_page_config(
 
 # ---------------- Load CSS ----------------
 load_css()
-if not login():
-    st.stop()
+
 # ---------------- Sidebar ----------------
 with st.sidebar:
     st.title("🏋️ FitGenie AI ")
@@ -26,7 +25,7 @@ with st.sidebar:
 
     st.markdown("---")
     st.info("Built using Machine Learning + Google Gemini AI")
-logout()
+
 # ---------------- Home Page ----------------
 st.title("💪 FitGenie AI")
 
