@@ -44,7 +44,7 @@ cd FitGenie_AI
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
+LIVE LINK:  "https://fitgenieai-6rvncq2wjbr3s8yypsdohd.streamlit.app/"
 ## 🔮 Future Improvements
 
 - Workout progress tracking
